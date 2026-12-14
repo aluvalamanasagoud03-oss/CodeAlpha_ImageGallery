@@ -1,0 +1,53 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Image Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>My Image Gallery</h1>
+       <p>A collection of beautiful pictures</p>
+    </header>
+
+    <main>
+
+<div class="filters">
+    <button class="filter-btn active" data-filter="all">All</button>
+    <button class="filter-btn" data-filter="nature">Nature</button>
+    <button class="filter-btn" data-filter="animals">Animals</button>
+    <button class="filter-btn" data-filter="mountains">Mountains</button>
+</div>
+        <section class="gallery">
+           <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=400&h=300&fit=crop" alt="Snowy mountains" data-category="mountains">
+
+<img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=400&h=300&fit=crop" alt="Green forest" data-category="nature">
+<img src="https://images.unsplash.com/photo-1543466835-00a7907e9de1?w=400&h=300&fit=crop" alt="Dog" data-category="animals">
+
+
+<img src="https://images.unsplash.com/photo-1454496522488-7a8e488e8606?w=400&h=300&fit=crop" alt="Mountain peaks" data-category="mountains">
+
+<img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?w=400&h=300&fit=crop" alt="Beautiful flowers" data-category="nature">
+
+<img src="https://images.unsplash.com/photo-1561731216-c3a4d99437d5?w=400&h=300&fit=crop" alt="Wildlife" data-category="animals">
+        </section>
+    </main>
+<div id="lightbox" class="lightbox">
+    <span id="close">&times;</span>
+
+    <button id="prev">❮</button>
+
+    <img id="lightbox-img" src="" alt="Enlarged image">
+
+    <button id="next">❯</button>
+</div>
+<footer>
+    <p>© 2026 My Image Gallery | Created by  Aluvala Manasa</p>
+</footer>
+    <script src="script.js"></script>
+</body>
+</html>
